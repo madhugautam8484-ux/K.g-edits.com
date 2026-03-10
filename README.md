@@ -1,2 +1,2 @@
 # K.g-edits.com
-Editing website
+Editing wwebsite 
